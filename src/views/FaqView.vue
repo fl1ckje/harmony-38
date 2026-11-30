@@ -2,6 +2,7 @@
 import { CircleHelp } from '@lucide/vue'
 import PageHero from '@/components/PageHero.vue'
 import CtaRow from '@/components/CtaRow.vue'
+import doctor from '@/assets/doctor_main.png'
 
 // Тексты-заглушки: проверьте и отредактируйте вместе с врачом
 const faq = [
@@ -14,7 +15,7 @@ const faq = [
 </script>
 
 <template>
-  <PageHero title="Вопросы и ответы" tagline="Ответы на частые вопросы" :icon="CircleHelp" />
+  <PageHero title="Вопросы и ответы" tagline="Ответы на частые вопросы" :icon="CircleHelp" :img="doctor"/>
   <div class="mt-10 space-y-3">
     <details v-for="f in faq" :key="f.q" class="glass group p-5">
       <summary class="cursor-pointer list-none text-lg font-bold marker:hidden">{{ f.q }}</summary>
