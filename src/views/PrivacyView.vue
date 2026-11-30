@@ -1,0 +1,39 @@
+<script setup lang="ts">
+import { Lock, EyeOff, FileUser, Stethoscope, UsersRound, HeartHandshake } from '@lucide/vue'
+import PageHero from '@/components/PageHero.vue'
+import CtaRow from '@/components/CtaRow.vue'
+import Messengers from '@/components/Messengers.vue'
+import doctor from '@/assets/doctor_main.png'
+
+const meaning = [
+  { i: EyeOff, t: 'Анонимное обращение', d: 'Вы можете получить помощь без разглашения личных данных' },
+  { i: FileUser, t: 'Защита информации', d: 'Ваши данные не передаются третьим лицам' },
+  { i: Stethoscope, t: 'Медицинская тайна', d: 'Соблюдаем все нормы законодательства РФ' },
+  { i: UsersRound, t: 'Без огласки', d: 'Информация о вашем обращении не попадёт к близким, на работу или в другие службы' },
+]
+const how = ['Работаем по стандартам медицинской этики', 'Используем защищённые каналы связи', 'Доступ к информации имеют только лечащие специалисты', 'Храним медицинские данные в соответствии с законом']
+</script>
+
+<template>
+  <PageHero title="Конфиденциальность" tagline="Ваша безопасность и доверие — наш приоритет" :icon="Lock" :img="doctor">
+    <p class="accent-line">В «ГАРМОНИЯ_38» мы гарантируем полную конфиденциальность при обращении за медицинской помощью по вопросам алкогольной и наркотической зависимости.</p>
+    <p>Контактные данные используются только для связи с вами и обработки обращения.</p>
+  </PageHero>
+
+  <h2 class="mt-12 text-center text-3xl font-extrabold">Что это значит для вас?</h2>
+  <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+    <div v-for="m in meaning" :key="m.t" class="glass p-5 text-center">
+      <component :is="m.i" class="mx-auto size-10" /><h3 class="mt-3 font-bold">{{ m.t }}</h3><p class="mt-1 text-sm text-white/80">{{ m.d }}</p>
+    </div>
+  </div>
+
+  <section class="glass mt-10 p-6">
+    <h2 class="text-2xl font-extrabold">Как мы обеспечиваем конфиденциальность?</h2>
+    <ul class="mt-4 space-y-3">
+      <li v-for="h in how" :key="h" class="flex items-center gap-3"><span class="grid size-6 place-items-center rounded-full bg-brand text-sm font-bold">✓</span>{{ h }}</li>
+    </ul>
+  </section>
+
+  <p class="glass mt-6 flex items-center gap-4 p-5"><HeartHandshake class="size-10 shrink-0 text-brand" /><span><b>Вы можете быть уверены:</b> ваше обращение в «ГАРМОНИЯ_38» останется строго конфиденциальным.</span></p>
+  <div class="mt-8 space-y-6"><CtaRow primary="Получить консультацию" /><Messengers /></div>
+</template>

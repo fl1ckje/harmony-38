@@ -1,0 +1,56 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Montserrat', ui-sans-serif, system-ui, sans-serif;
+  --color-night: #050d24;
+  --color-panel: #0a1a3f;
+  --color-neon: #2d8cff;
+  --color-brand: #e5172b;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    @apply bg-night font-sans text-white antialiased;
+    /* background-image: */
+      /* radial-gradient(60rem 30rem at 85% -5%, rgb(45 140 255 / 0.22), transparent 60%), */
+      /* radial-gradient(40rem 25rem at 0% 40%, rgb(229 23 43 / 0.10), transparent 60%); */
+    /* background-attachment: fixed; */
+    /* background-image: url('./assets/background.png'); */
+  }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-neon; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { animation: none !important; transition: none !important; }
+  }
+}
+
+@utility glass {
+  @apply rounded-2xl border border-neon/50 bg-panel/60 backdrop-blur-sm;
+  box-shadow: 0 0 22px rgb(45 140 255 / 0.18), inset 0 0 18px rgb(45 140 255 / 0.08);
+}
+
+@utility btn {
+  @apply inline-flex items-center justify-center gap-3 rounded-full px-7 py-4 text-base font-bold transition active:scale-[.98] sm:text-lg;
+}
+
+@utility btn-red {
+  @apply btn bg-linear-to-b from-[#ff3b4a] to-[#c40f20] text-white;
+  box-shadow: 0 0 26px rgb(229 23 43 / 0.55), inset 0 1px 0 rgb(255 255 255 / 0.35);
+  &:hover { filter: brightness(1.1); }
+}
+
+@utility btn-ghost {
+  @apply btn border-2 border-neon/70 bg-panel/50 text-white;
+  box-shadow: 0 0 20px rgb(45 140 255 / 0.35);
+  &:hover { @apply bg-neon/20; }
+}
+
+@utility tag-red {
+  @apply inline-block rounded-xl bg-linear-to-r from-brand/90 to-brand/30 px-4 py-1 italic;
+  box-shadow: 0 0 16px rgb(229 23 43 / 0.45);
+}
+
+@utility accent-line {
+  @apply border-l-4 border-brand pl-4;
+}
