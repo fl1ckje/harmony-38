@@ -11,10 +11,10 @@ withDefaults(defineProps<{ primary?: string; secondary?: string }>(), {
 <template>
   <div class="flex flex-wrap gap-4 *:grow *:basis-72 *:text-center">
     <a :href="site.phoneHref" class="btn-red">
-      <Phone class="size-6 shrink-0" /><span class="text-balance">{{ primary }}</span>
+      <Phone class="size-5 shrink-0 sm:size-6" />{{ primary }}
     </a>
     <RouterLink :to="{ name: 'contacts', hash: '#callback' }" class="btn-ghost">
-      <CalendarDays class="size-6 shrink-0" /><span class="text-balance">{{ secondary }}</span>
+      <CalendarDays class="size-5 shrink-0 sm:size-6" />{{ secondary }}
     </RouterLink>
   </div>
 </template>
