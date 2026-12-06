@@ -22,7 +22,7 @@ watch(open, (v) => (document.body.style.overflow = v ? 'hidden' : ''))
       <RouterLink to="/" class="contents xl:flex xl:shrink-0 xl:items-center xl:gap-3">
         <LogoMark class="shrink-0" />
         <span class="text-center leading-tight xl:text-left">
-          <span class="block text-lg font-extrabold whitespace-nowrap sm:text-xl">ГАРМОНИЯ<span
+          <span class="block text-2xl font-extrabold whitespace-nowrap sm:text-xl">ГАРМОНИЯ<span
               class="text-brand">_38</span></span>
           <span
             class="hidden text-[11px] font-medium tracking-wide whitespace-nowrap text-white/70 uppercase sm:block">Наркологическая
