@@ -38,17 +38,22 @@ const steps = [
   <h2 class="mt-12 text-center text-3xl font-extrabold">В каких ситуациях мы выезжаем</h2>
   <ul class="mt-6 grid gap-4 md:grid-cols-2">
     <li v-for="s in situations" :key="s.title" class="glass flex items-center gap-4 p-5">
-      <component :is="s.icon" class="size-9 shrink-0" /><span class="flex-1"><b>{{ s.title }}</b><br /><span class="text-sm text-white/80">{{ s.text }}</span></span><ChevronRight class="text-brand" />
+      <component :is="s.icon" class="size-9 shrink-0" /><span class="flex-1"><b>{{ s.title }}</b><br /><span class="text-sm text-white/80">{{ s.text }}</span></span>
     </li>
   </ul>
 
   <h2 class="mt-12 text-3xl font-extrabold">Как проходит выезд</h2>
-  <ol class="glass mt-6 grid gap-6 p-6 sm:grid-cols-2 lg:grid-cols-4">
-    <li v-for="(s, n) in steps" :key="s.t" class="flex items-center gap-4">
-      <component :is="s.i" class="size-10 shrink-0" /><span class="font-semibold">{{ s.t }}</span>
-      <ChevronRight v-if="n < steps.length - 1" class="ml-auto hidden text-brand lg:block" />
+  <ol class="glass mt-6 flex flex-col p-4 sm:flex-row sm:items-start sm:gap-2 sm:p-6">
+  <template v-for="(s, n) in steps" :key="s.t">
+    <li class="flex items-center gap-4 py-1.5 sm:flex-1 sm:flex-col sm:gap-3 sm:py-0 sm:text-center">
+      <component :is="s.i" class="size-9 shrink-0 sm:size-10" />
+      <span class="text-sm leading-snug font-semibold text-balance wrap-break-word hyphens-auto lg:text-base">{{ s.t }}</span>
     </li>
-  </ol>
+    <li v-if="n < steps.length - 1" aria-hidden="true" class="flex w-9 justify-center sm:mt-2 sm:w-auto sm:shrink-0">
+      <ChevronRight class="size-5 rotate-90 text-brand sm:size-6 sm:rotate-0" stroke-width="3" />
+    </li>
+  </template>
+</ol>
 
   <div class="mt-10 space-y-6"><CtaRow primary="Вызвать врача на дом" secondary="Получить консультацию" /><Messengers /></div>
 </template>
