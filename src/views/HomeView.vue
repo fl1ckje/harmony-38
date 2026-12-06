@@ -6,22 +6,29 @@ import Trust from '@/components/Trust.vue'
 import CtaRow from '@/components/CtaRow.vue'
 import Messengers from '@/components/Messengers.vue'
 import { services, site } from '@/data/site'
+import ServiceLink from '@/components/ServiceLink.vue'
 </script>
 
 <template>
   <section class="grid items-center gap-6 pt-8 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] lg:pt-12">
-  <div class="min-w-0">
-    <LogoMark class="h-16! w-20!" />
-    <h1 class="mt-2 text-[clamp(1.75rem,9.5vw,3.25rem)] leading-none font-extrabold md:text-6xl xl:text-7xl">
-      ГАРМОНИЯ<span class="text-brand">_38</span>
-    </h1>
+    <div class="min-w-0">
+      <LogoMark class="h-16! w-20!" />
+      <h1 class="mt-2 text-[clamp(1.75rem,9.5vw,3.25rem)] leading-none font-extrabold md:text-6xl xl:text-7xl">
+        ГАРМОНИЯ<span class="text-brand">_38</span>
+      </h1>
       <p class="mt-3 text-lg font-semibold tracking-wider uppercase sm:text-2xl">Наркологическая служба</p>
       <p class="mt-8 max-w-xl text-2xl leading-snug font-extrabold sm:text-4xl">
         Медицинская помощь при алкогольной и <span class="tag-red not-italic">наркотической</span> зависимости
       </p>
-      <div class="mt-6"><Trust /></div>
-      <div class="mt-8 max-w-xl"><CtaRow /></div>
-      <div class="mt-6"><Messengers /></div>
+      <div class="mt-6">
+        <Trust />
+      </div>
+      <div class="mt-8 max-w-xl">
+        <CtaRow />
+      </div>
+      <div class="mt-6">
+        <Messengers />
+      </div>
     </div>
     <img :src="doctor" alt="Врач-нарколог ГАРМОНИЯ_38"
       class="mx-auto max-h-64 w-auto object-contain sm:max-h-80 lg:max-h-96 lg:justify-self-end mask-[linear-gradient(to_bottom,#000_75%,transparent)]" />
@@ -30,12 +37,16 @@ import { services, site } from '@/data/site'
   <section class="mt-14">
     <h2 class="text-center text-2xl font-extrabold tracking-wide uppercase sm:text-3xl">Наши услуги</h2>
     <div class="mt-6 grid gap-4 md:grid-cols-2">
-      <RouterLink v-for="s in services" :key="s.title" to="/services" class="glass flex items-center gap-5 p-5 transition hover:bg-neon/20">
+      <ServiceLink v-for="s in services" :key="s.id" :service="s.id"
+        class="glass flex items-center gap-5 p-5 transition hover:bg-neon/20">
         <component :is="s.icon" class="size-10 shrink-0" />
-        <span class="flex-1"><span class="block text-lg font-bold">{{ s.title }}</span><span class="text-sm text-white/80">{{ s.text }}</span></span>
+        <span class="flex-1"><span class="block text-lg font-bold">{{ s.title }}</span><span
+            class="text-sm text-white/80">{{ s.text }}</span></span>
         <ChevronRight class="size-7 text-brand" />
-      </RouterLink>
+      </ServiceLink>
     </div>
-    <div class="mx-auto mt-8 max-w-2xl"><CtaRow :primary="site.phone" /></div>
+    <div class="mx-auto mt-8 max-w-2xl">
+      <CtaRow :primary="site.phone" />
+    </div>
   </section>
 </template>

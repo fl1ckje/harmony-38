@@ -3,6 +3,7 @@ import {
   Home, Info, ClipboardList, Car, ShieldCheck, Star, Phone,
   Wine, Pill, Droplets, Stethoscope, BriefcaseMedical, HeartHandshake,
 } from '@lucide/vue'
+import type { ServiceId } from './serviceDetails'
 
 export const site = {
   name: 'ГАРМОНИЯ_38',
@@ -27,11 +28,11 @@ export const nav: { to: string; label: string; icon: Component }[] = [
   { to: '/about', label: 'О нас', icon: Info },
 ]
 
-export const services: { title: string; text: string; icon: Component }[] = [
-  { title: 'Вывод из запоя', text: 'Детоксикация и восстановление', icon: Droplets },
-  { title: 'Выезд врача на дом', text: 'По Иркутску', icon: Home },
-  { title: 'Лечение зависимости', text: 'Комплексная медицинская помощь', icon: ShieldCheck },
-  { title: 'Консультация нарколога', text: 'Подбор индивидуальной программы', icon: Stethoscope },
+export const services: { id: ServiceId | 'home-visit'; title: string; text: string; icon: Component }[] = [
+  { id: 'detox', title: 'Вывод из запоя', text: 'Детоксикация и восстановление', icon: Droplets },
+  { id: 'home-visit', title: 'Выезд врача на дом', text: 'По Иркутску', icon: Home },
+  { id: 'treatment', title: 'Лечение зависимости', text: 'Комплексная медицинская помощь', icon: ShieldCheck },
+  { id: 'consultation', title: 'Консультация нарколога', text: 'Подбор индивидуальной программы', icon: Stethoscope },
 ]
 
 export const situations: { title: string; text: string; icon: Component }[] = [

@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import AppHeader from '@/components/AppHeader.vue'
 import AppFooter from '@/components/AppFooter.vue'
+import ServiceModal from '@/components/ServiceModal.vue'
 </script>
 
 <template>
@@ -9,6 +10,5 @@ import AppFooter from '@/components/AppFooter.vue'
     <RouterView />
   </main>
   <AppFooter />
+  <ServiceModal />
 </template>
-
-<style></style>
