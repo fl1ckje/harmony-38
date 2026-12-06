@@ -19,11 +19,14 @@ watch(open, (v) => (document.body.style.overflow = v ? 'hidden' : ''))
         <Menu class="size-6" />
       </button>
 
-      <RouterLink to="/" class="flex shrink-0 items-center gap-3">
-        <LogoMark />
-        <span class="leading-tight">
-          <span class="block whitespace-nowrap text-lg font-extrabold sm:text-xl">ГАРМОНИЯ<span class="text-brand">_38</span></span>
-          <span class="hidden whitespace-nowrap text-[11px] font-medium uppercase tracking-wide text-white/70 sm:block">Наркологическая служба</span>
+      <RouterLink to="/" class="flex min-w-0 flex-1 items-center gap-3 xl:flex-none">
+        <LogoMark class="shrink-0" />
+        <span class="min-w-0 flex-1 text-center leading-tight xl:flex-none xl:text-left">
+          <span class="block text-lg font-extrabold whitespace-nowrap sm:text-xl">ГАРМОНИЯ<span
+              class="text-brand">_38</span></span>
+          <span
+            class="hidden text-[11px] font-medium tracking-wide whitespace-nowrap text-white/70 uppercase sm:block">Наркологическая
+            служба</span>
         </span>
       </RouterLink>
 
@@ -47,7 +50,9 @@ watch(open, (v) => (document.body.style.overflow = v ? 'hidden' : ''))
             <div class="text-sm text-white/80">Наркологическая служба<br />г. Иркутск</div>
           </div>
         </div>
-        <button aria-label="Закрыть меню" @click="open = false"><X class="size-9" /></button>
+        <button aria-label="Закрыть меню" @click="open = false">
+          <X class="size-9" />
+        </button>
       </div>
 
       <nav class="mt-6 flex flex-col" aria-label="Меню">
@@ -59,7 +64,9 @@ watch(open, (v) => (document.body.style.overflow = v ? 'hidden' : ''))
       </nav>
 
       <a :href="site.phoneHref" class="btn-red mt-8 w-full text-xl">Вызвать специалиста</a>
-      <div class="mt-6 flex justify-center"><Messengers :label="false" /></div>
+      <div class="mt-6 flex justify-center">
+        <Messengers :label="false" />
+      </div>
       <p class="mt-6 flex items-center justify-center gap-2 border-t border-white/20 pt-5 font-semibold">
         <MapPin class="size-5 text-brand" />Иркутск
       </p>

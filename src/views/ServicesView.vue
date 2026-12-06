@@ -17,7 +17,7 @@ const all = [
       назовёт стоимость до начала лечения.</p>
   </PageHero>
 
-  <<div class="mt-10 grid gap-4 md:grid-cols-2">
+  <div class="mt-10 grid gap-4 md:grid-cols-2">
     <ServiceLink v-for="s in all" :key="s.title" :service="s.id" class="glass flex items-center gap-5 p-6 transition"
       :class="s.id && 'hover:bg-neon/20'">
       <component :is="s.icon" class="size-10 shrink-0" />
