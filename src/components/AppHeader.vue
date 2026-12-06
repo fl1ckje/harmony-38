@@ -14,14 +14,15 @@ watch(open, (v) => (document.body.style.overflow = v ? 'hidden' : ''))
 
 <template>
   <header class="sticky top-0 z-40 px-3 pt-3 sm:px-6">
-    <div class="glass mx-auto flex max-w-360 items-center gap-4 px-4 py-2.5 bg-night/80!">
+    <div
+      class="glass mx-auto flex max-w-360 items-center justify-between gap-4 bg-night/80! px-4 py-2.5 xl:justify-start">
       <button class="rounded-xl border border-neon/60 p-2 xl:hidden" aria-label="Открыть меню" @click="open = true">
         <Menu class="size-6" />
       </button>
 
-      <RouterLink to="/" class="flex min-w-0 flex-1 items-center gap-3 xl:flex-none">
+      <RouterLink to="/" class="contents xl:flex xl:shrink-0 xl:items-center xl:gap-3">
         <LogoMark class="shrink-0" />
-        <span class="min-w-0 flex-1 text-center leading-tight xl:flex-none xl:text-left">
+        <span class="text-center leading-tight xl:text-left">
           <span class="block text-lg font-extrabold whitespace-nowrap sm:text-xl">ГАРМОНИЯ<span
               class="text-brand">_38</span></span>
           <span

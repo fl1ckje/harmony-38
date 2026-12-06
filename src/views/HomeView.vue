@@ -10,7 +10,7 @@ import doctor from '@/assets/doctor_main.png'
 </script>
 
 <template>
-  <section class="grid items-center gap-6 pt-8 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] lg:pt-12">
+  <section class="grid items-center gap-6 pt-8 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] lg:pt-12">
     <div class="min-w-0">
       <div class="flex items-center gap-[0.4em] text-[clamp(1.4rem,8.6vw,3rem)] xl:text-6xl">
         <img :src="logoCross" alt="" class="h-[1.9em] w-auto shrink-0 drop-shadow-[0_0_12px_rgba(45,140,255,.6)]" />
