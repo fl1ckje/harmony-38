@@ -6,14 +6,13 @@ import {
 
 export const site = {
   name: 'ГАРМОНИЯ_38',
-  phone: '+7 (914) 956-42-22',
-  phoneHref: 'tel:+79149564222',
+  phone: '+7 (999) 686-93-33',
+  phoneHref: 'tel:+79996869333',
   region: 'Иркутск',
-  // TODO: замените на реальные ссылки
   links: {
-    telegram: 'https://t.me/',
-    whatsapp: 'https://wa.me/79149564222',
-    vk: 'https://vk.com/',
+    telegram: 'https://t.me/Soleny_09',
+    whatsapp: 'https://wa.me/message/VD5H3MY2WGQ7L1',
+    vk: 'https://vk.ru/garmonia_38',
     max: 'https://max.ru/',
   },
 }
@@ -26,7 +25,6 @@ export const nav: { to: string; label: string; icon: Component }[] = [
   { to: '/contacts', label: 'Контакты', icon: Phone },
   { to: '/reviews', label: 'Отзывы', icon: Star },
   { to: '/about', label: 'О нас', icon: Info },
-  // { to: '/faq', label: 'Вопросы и ответы', icon: CircleHelp },
 ]
 
 export const services: { title: string; text: string; icon: Component }[] = [
