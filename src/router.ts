@@ -1,10 +1,10 @@
-import { createRouter, createWebHashHistory } from 'vue-router'
+import { createRouter, createWebHistory } from 'vue-router'
 
 const page = (name: string, path: string, loader: () => Promise<unknown>, title: string) =>
   ({ name, path, component: loader as never, meta: { title } })
 
 export const router = createRouter({
-  history: createWebHashHistory(import.meta.env.BASE_URL),
+  history: createWebHistory(import.meta.env.BASE_URL),
   routes: [
     page('home', '/', () => import('./views/HomeView.vue'), 'Наркологическая служба в Иркутске'),
     page('home-visit', '/home-visit', () => import('./views/HomeVisitView.vue'), 'Выезд врача на дом'),
