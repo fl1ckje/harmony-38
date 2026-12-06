@@ -43,14 +43,14 @@ const steps = [
   </ul>
 
   <h2 class="mt-12 text-3xl font-extrabold">Как проходит выезд</h2>
-  <ol class="glass mt-6 flex flex-col p-4 sm:flex-row sm:items-start sm:gap-2 sm:p-6">
+  <ol class="glass mt-6 flex flex-col p-4 md:flex-row md:items-start md:gap-2 md:p-6">
   <template v-for="(s, n) in steps" :key="s.t">
-    <li class="flex items-center gap-4 py-1.5 sm:flex-1 sm:flex-col sm:gap-3 sm:py-0 sm:text-center">
-      <component :is="s.i" class="size-9 shrink-0 sm:size-10" />
-      <span class="text-sm leading-snug font-semibold text-balance wrap-break-word hyphens-auto lg:text-base">{{ s.t }}</span>
+    <li class="flex items-center gap-4 py-1.5 md:flex-1 md:flex-col md:gap-3 md:py-0 md:text-center">
+      <component :is="s.i" class="size-9 shrink-0 md:size-10" />
+      <span class="text-sm leading-snug font-semibold text-balance hyphens-none lg:text-base">{{ s.t }}</span>
     </li>
-    <li v-if="n < steps.length - 1" aria-hidden="true" class="flex w-9 justify-center sm:mt-2 sm:w-auto sm:shrink-0">
-      <ChevronRight class="size-5 rotate-90 text-brand sm:size-6 sm:rotate-0" stroke-width="3" />
+    <li v-if="n < steps.length - 1" aria-hidden="true" class="flex w-9 justify-center md:mt-2 md:w-auto md:shrink-0">
+      <ChevronRight class="size-5 rotate-90 text-brand md:size-6 md:rotate-0" stroke-width="3" />
     </li>
   </template>
 </ol>
