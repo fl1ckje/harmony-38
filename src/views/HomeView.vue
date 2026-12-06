@@ -20,7 +20,6 @@ import doctor from '@/assets/doctor_main.png'
           </p>
         </div>
       </div>
-      <p class="mt-3 text-lg font-semibold tracking-wider uppercase sm:text-2xl">Наркологическая служба</p>
       <p class="mt-8 max-w-xl text-2xl leading-snug font-extrabold sm:text-4xl">
         Медицинская помощь при алкогольной и наркотической зависимости
       </p>
