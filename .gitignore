@@ -177,3 +177,6 @@ __screenshots__/
 
 # Vite
 *.timestamp-*-*.mjs
+
+# Repomix
+repomix-output.xml
