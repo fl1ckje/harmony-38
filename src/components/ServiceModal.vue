@@ -2,7 +2,6 @@
 import { computed, ref, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import { X } from '@lucide/vue'
-import CtaRow from './CtaRow.vue'
 import { serviceDetails } from '@/data/serviceDetails'
 import { services } from '@/data/site'
 import { activeService, closeService } from '@/composables/useServiceModal'
@@ -21,7 +20,6 @@ watch(activeService, (id) => {
   else if (!id && el.open) el.close()
 })
 
-// при переходе на другую страницу (например, «Записаться на консультацию») окно закрывается
 watch(() => route.fullPath, closeService)
 </script>
 
@@ -34,18 +32,17 @@ watch(() => route.fullPath, closeService)
     @close="closeService"
   >
     <template v-if="detail">
-      <header class="flex items-start gap-4 border-b border-neon/30 p-5 sm:p-6">
+      <header class="flex items-center gap-4 border-b border-neon/30 p-5 sm:p-6">
         <component :is="icon" v-if="icon" class="size-9 shrink-0 text-brand sm:size-10" />
-        <div class="min-w-0 flex-1">
-          <h2 id="service-modal-title" class="text-xl leading-tight font-extrabold wrap-break-word sm:text-2xl">{{ detail.title }}</h2>
-          <p class="tag-red mt-3 text-sm font-bold sm:text-base">{{ detail.subtitle }}</p>
-        </div>
+        <h2 id="service-modal-title" class="min-w-0 flex-1 text-xl leading-tight font-extrabold wrap-break-word sm:text-2xl">{{ detail.title }}</h2>
         <button type="button" class="shrink-0 cursor-pointer rounded-xl border border-neon/60 p-2 transition hover:bg-neon/20" aria-label="Закрыть" @click="closeService">
           <X class="size-6" />
         </button>
       </header>
 
       <div :key="activeService ?? ''" class="min-h-0 flex-1 space-y-6 overflow-y-auto p-5 sm:p-6">
+        <p class="tag-red w-full text-sm font-bold sm:text-base">{{ detail.subtitle }}</p>
+
         <p v-for="p in detail.intro" :key="p" class="leading-relaxed text-white/90">{{ p }}</p>
 
         <section v-for="l in detail.lists" :key="l.title" class="glass p-5">
@@ -67,8 +64,6 @@ watch(() => route.fullPath, closeService)
           <p v-for="c in detail.closing" :key="c.text" :class="c.strong ? 'text-lg font-extrabold' : 'text-white/90'">{{ c.text }}</p>
         </div>
       </div>
-
-      <footer class="border-t border-neon/30 p-4 sm:p-5"><CtaRow /></footer>
     </template>
   </dialog>
 </template>
