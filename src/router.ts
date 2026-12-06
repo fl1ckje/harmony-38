@@ -13,7 +13,6 @@ export const router = createRouter({
     page('contacts', '/contacts', () => import('./views/ContactsView.vue'), 'Контакты'),
     page('reviews', '/reviews', () => import('./views/ReviewsView.vue'), 'Отзывы'),
     page('about', '/about', () => import('./views/AboutView.vue'), 'О нас'),
-    // page('faq', '/faq', () => import('./views/FaqView.vue'), 'Вопросы и ответы'),
     { path: '/:pathMatch(.*)*', redirect: '/' },
   ],
   scrollBehavior: (to) => (to.hash ? { el: to.hash, behavior: 'smooth', top: 90 } : { top: 0 }),
