@@ -14,8 +14,7 @@ watch(open, (v) => (document.body.style.overflow = v ? 'hidden' : ''))
 
 <template>
   <header class="sticky top-0 z-40 px-3 pt-3 sm:px-6">
-    <div
-      class="glass mx-auto flex max-w-360 items-center justify-between gap-4 bg-night/80! px-4 py-2.5 xl:justify-start">
+    <div class="glass mx-auto flex max-w-360 items-center justify-evenly bg-night/80! py-2.5 xl:justify-start xl:gap-4 xl:px-4">
       <button class="rounded-xl border border-neon/60 p-2 xl:hidden" aria-label="Открыть меню" @click="open = true">
         <Menu class="size-6" />
       </button>
