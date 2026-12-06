@@ -27,11 +27,13 @@ const steps = [
     <Trust />
   </PageHero>
 
-  <div class="mt-10 grid grid-cols-2 gap-4 lg:grid-cols-4">
-    <div v-for="f in facts" :key="f.t" class="glass p-5 text-center">
-      <component :is="f.i" class="mx-auto size-10" /><p class="mt-3 font-bold">{{ f.t }}</p><p class="text-sm text-white/80">{{ f.d }}</p>
-    </div>
+  <div class="mt-10 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
+  <div v-for="f in facts" :key="f.t" class="glass min-w-0 p-3 text-center sm:p-5">
+    <component :is="f.i" class="mx-auto size-9 sm:size-10" />
+    <p class="mt-3 text-[15px] leading-snug font-bold wrap-break-word hyphens-auto sm:text-base">{{ f.t }}</p>
+    <p class="text-[13px] leading-snug text-white/80 wrap-break-word hyphens-auto sm:text-sm">{{ f.d }}</p>
   </div>
+</div>
 
   <h2 class="mt-12 text-center text-3xl font-extrabold">В каких ситуациях мы выезжаем</h2>
   <ul class="mt-6 grid gap-4 md:grid-cols-2">
