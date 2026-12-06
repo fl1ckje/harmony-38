@@ -1,25 +1,12 @@
-# harmony-38
+# ГАРМОНИЯ_38 — лендинг наркологической службы
 
-This template should help get you started developing with Vue 3 in Vite.
+Vue 3 + Vite + Tailwind CSS 4. Статическая сборка для GitHub Pages.
 
-## Customize configuration
+## Команды
 
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
+```bash
 npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
-npm run dev
-```
-
-### Type-Check, Compile and Minify for Production
-
-```sh
-npm run build
+npm run dev       # разработка
+npm run build     # статика в dist/
+npm run preview   # проверить сборку локально
 ```
