@@ -24,7 +24,7 @@ function submit() {
   <div class="mt-10 grid gap-6 lg:grid-cols-2">
     <div class="space-y-4">
       <a :href="site.phoneHref" class="btn-red w-full text-2xl"><Phone class="size-7" />{{ site.phone }}</a>
-      <Messengers :label="true" class="justify-center" />
+      <Messengers center />
       <ul class="space-y-3">
         <li class="glass flex items-center gap-4 p-5"><Clock class="size-9 shrink-0" /><span><b>Режим работы</b><br />Круглосуточно, без выходных — 24/7</span></li>
         <li class="glass flex items-center gap-4 p-5"><MapPin class="size-9 shrink-0" /><span><b>Зона обслуживания</b><br />Иркутск и Иркутский район</span></li>

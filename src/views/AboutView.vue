@@ -4,7 +4,6 @@ import PageHero from '@/components/PageHero.vue'
 import CtaRow from '@/components/CtaRow.vue'
 import Messengers from '@/components/Messengers.vue'
 import { services } from '@/data/site'
-import doctor from '@/assets/doctor_main.png'
 
 const principles = [
   { t: 'Конфиденциальность', d: 'Полная анонимность и защита данных', i: ShieldCheck },
@@ -16,7 +15,7 @@ const directions = ['Лечение алкогольной зависимост�
 </script>
 
 <template>
-  <PageHero title="О нас" tagline="Профессиональная медицинская помощь при алкогольной и наркотической зависимости" :icon="Info" :img="doctor">
+  <PageHero title="О нас" tagline="Профессиональная медицинская помощь при алкогольной и наркотической зависимости" :icon="Info">
     <p class="accent-line">«ГАРМОНИЯ_38» — наркологическая служба, оказывающая комплексную медицинскую помощь людям, столкнувшимся с алкогольной и наркотической зависимостью, а также их последствиями.</p>
     <p>Мы понимаем, что за каждой зависимостью стоит человек, его здоровье, семья и будущее. Наша задача — не просто снять симптомы, а помочь вернуть контроль над жизнью, здоровьем и внутреннюю гармонию.</p>
   </PageHero>

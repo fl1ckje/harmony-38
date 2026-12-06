@@ -5,6 +5,7 @@ import { Menu, X, MapPin } from '@lucide/vue'
 import LogoMark from './LogoMark.vue'
 import Messengers from './Messengers.vue'
 import { nav, site } from '@/data/site'
+import Pulse from './Pulse.vue'
 
 const open = ref(false)
 const route = useRoute()
@@ -27,6 +28,8 @@ watch(open, (v) => (document.body.style.overflow = v ? 'hidden' : ''))
         </span>
       </RouterLink>
 
+      <Pulse class="hidden h-7! w-28! sm:block xl:hidden 2xl:block" />
+
       <span class="hidden h-10 w-px shrink-0 bg-white/30 xl:block" aria-hidden="true" />
 
       <nav class="hidden flex-1 items-center justify-between gap-0.5 xl:flex" aria-label="Основное меню">
@@ -36,10 +39,6 @@ watch(open, (v) => (document.body.style.overflow = v ? 'hidden' : ''))
           <component :is="item.icon" class="hidden size-4 2xl:block" />{{ item.label }}
         </RouterLink>
       </nav>
-
-      <!-- <span class="ml-auto flex items-center gap-1 text-right text-xs font-semibold leading-tight">
-        <MapPin class="size-5 text-white" />{{ site.region }}
-      </span> -->
     </div>
 
     <div v-if="open" class="fixed inset-0 z-50 overflow-y-auto bg-night p-5 xl:hidden" role="dialog" aria-modal="true">
