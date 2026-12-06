@@ -27,7 +27,7 @@ function submit() {
       <Messengers center />
       <ul class="space-y-3">
         <li class="glass flex items-center gap-4 p-5"><Clock class="size-9 shrink-0" /><span><b>Режим работы</b><br />Круглосуточно, без выходных — 24/7</span></li>
-        <li class="glass flex items-center gap-4 p-5"><MapPin class="size-9 shrink-0" /><span><b>Зона обслуживания</b><br />Иркутск и Иркутский район</span></li>
+        <li class="glass flex items-center gap-4 p-5"><MapPin class="size-9 shrink-0" /><span><b>Зона обслуживания</b><br />г. Иркутск</span></li>
         <li class="glass flex items-center gap-4 p-5"><ClipboardList class="size-9 shrink-0" /><span><b>Форма обращения</b><br />Выезд на дом, консультация, лечение</span></li>
       </ul>
     </div>

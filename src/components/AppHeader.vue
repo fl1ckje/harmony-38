@@ -44,7 +44,7 @@ watch(open, (v) => (document.body.style.overflow = v ? 'hidden' : ''))
           <LogoMark />
           <div class="leading-tight">
             <div class="text-xl font-extrabold">ГАРМОНИЯ<span class="text-brand">_38</span></div>
-            <div class="text-sm text-white/80">Наркологическая служба<br />Иркутск</div>
+            <div class="text-sm text-white/80">Наркологическая служба<br />г. Иркутск</div>
           </div>
         </div>
         <button aria-label="Закрыть меню" @click="open = false"><X class="size-9" /></button>
@@ -61,7 +61,7 @@ watch(open, (v) => (document.body.style.overflow = v ? 'hidden' : ''))
       <a :href="site.phoneHref" class="btn-red mt-8 w-full text-xl">Вызвать специалиста</a>
       <div class="mt-6 flex justify-center"><Messengers :label="false" /></div>
       <p class="mt-6 flex items-center justify-center gap-2 border-t border-white/20 pt-5 font-semibold">
-        <MapPin class="size-5 text-brand" />Иркутск и Иркутский район
+        <MapPin class="size-5 text-brand" />Иркутск
       </p>
     </div>
   </header>
