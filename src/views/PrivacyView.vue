@@ -42,12 +42,13 @@ const how = ['Работаем по стандартам медицинской 
   </section>
 
   <p class="glass mt-6 flex items-start gap-4 p-5">
-  <HeartHandshake class="size-10 shrink-0 text-brand" />
-  <span class="min-w-0 leading-relaxed">
-    <b>Вы можете быть уверены:</b> ваше обращение в «ГАРМОНИЯ_38» останется строго
-    <span class="rounded-md bg-brand font-semibold text-white shadow-[0_0_0_3px_#e5172b,0_0_14px_rgba(229,23,43,.5)] box-decoration-clone">конфиденциальным.</span>
-  </span>
-</p>
+    <HeartHandshake class="size-10 shrink-0 text-brand" />
+    <span class="min-w-0 leading-relaxed">
+      <b>Вы можете быть уверены:</b> ваше обращение в «ГАРМОНИЯ_38» останется строго
+      <span
+        class="relative isolate font-semibold text-white not-italic before:absolute before:-inset-x-1 before:-inset-y-0.5 before:-z-10 before:rounded-xl before:bg-linear-to-r before:from-brand/90 before:to-brand/30 before:shadow-[0_0_16px_rgba(229,23,43,.45)]">конфиденциальным.</span>
+    </span>
+  </p>
   <div class="mt-8 space-y-6">
     <CtaRow primary="Получить консультацию" />
     <Messengers />
