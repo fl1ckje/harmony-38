@@ -11,9 +11,9 @@ import { services, site } from '@/data/site'
 <template>
   <section class="grid items-center gap-6 pt-8 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] lg:pt-12">
   <div class="min-w-0">
-    <LogoMark class="h-16! w-20!" />
+    
     <h1 class="mt-2 text-[clamp(1.75rem,9.5vw,3.25rem)] leading-none font-extrabold md:text-6xl xl:text-7xl">
-      ГАРМОНИЯ<span class="text-brand">_38</span>
+      <LogoMark class="h-16! w-20!" /> ГАРМОНИЯ<span class="text-brand">_38</span>
     </h1>
       <p class="mt-3 text-lg font-semibold tracking-wider uppercase sm:text-2xl">Наркологическая служба</p>
       <p class="mt-8 max-w-xl text-2xl leading-snug font-extrabold sm:text-4xl">
