@@ -34,7 +34,7 @@ import doctor from '@/assets/doctor_main.png'
       </div>
     </div>
     <img :src="doctor" alt="Врач-нарколог ГАРМОНИЯ_38"
-      class="mx-auto max-h-64 w-auto object-contain sm:max-h-80 lg:max-h-96 lg:justify-self-end mask-[linear-gradient(to_bottom,#000_75%,transparent)]" />
+  class="mx-auto max-h-64 w-auto max-w-full object-contain sm:max-h-80 lg:max-h-140 lg:justify-self-end mask-[linear-gradient(to_bottom,#000_75%,transparent)]" />
   </section>
 
   <section class="mt-14">
