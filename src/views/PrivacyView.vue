@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Lock, EyeOff, FileUser, Stethoscope, UsersRound, HeartHandshake } from '@lucide/vue'
+import { Lock, EyeOff, FileUser, Stethoscope, UsersRound, HeartHandshake, Check } from '@lucide/vue'
 import PageHero from '@/components/PageHero.vue'
 import CtaRow from '@/components/CtaRow.vue'
 import Messengers from '@/components/Messengers.vue'
@@ -32,18 +32,22 @@ const how = ['Работаем по стандартам медицинской 
   <section class="glass mt-10 p-6">
     <h2 class="text-2xl font-extrabold">Как мы обеспечиваем конфиденциальность?</h2>
     <ul class="mt-4 space-y-3">
-      <li v-for="h in how" :key="h" class="flex items-center gap-3"><span
-          class="grid size-6 place-items-center rounded-full bg-brand text-sm font-bold">✓</span>{{ h }}</li>
+      <li v-for="h in how" :key="h" class="flex items-start gap-3">
+        <span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-brand">
+          <Check class="size-4" stroke-width="3" />
+        </span>
+        <span class="min-w-0 text-white/90">{{ h }}</span>
+      </li>
     </ul>
   </section>
 
-  <p class="glass mt-6 flex items-center gap-4 p-5">
-    <HeartHandshake class="size-10 shrink-0 text-brand" />
-    <span class="leading-loose">
-      <b>Вы можете быть уверены:</b> ваше обращение в «ГАРМОНИЯ_38»
-      <span class="tag-red font-semibold not-italic"> останется строго конфиденциальным.</span>
-    </span>
-  </p>
+  <p class="glass mt-6 flex items-start gap-4 p-5">
+  <HeartHandshake class="size-10 shrink-0 text-brand" />
+  <span class="min-w-0 leading-relaxed">
+    <b>Вы можете быть уверены:</b> ваше обращение в «ГАРМОНИЯ_38» останется строго
+    <span class="rounded-md bg-brand font-semibold text-white shadow-[0_0_0_3px_#e5172b,0_0_14px_rgba(229,23,43,.5)] box-decoration-clone">конфиденциальным.</span>
+  </span>
+</p>
   <div class="mt-8 space-y-6">
     <CtaRow primary="Получить консультацию" />
     <Messengers />
