@@ -3,7 +3,6 @@ import { Lock, EyeOff, FileUser, Stethoscope, UsersRound, HeartHandshake } from 
 import PageHero from '@/components/PageHero.vue'
 import CtaRow from '@/components/CtaRow.vue'
 import Messengers from '@/components/Messengers.vue'
-import doctor from '@/assets/doctor_main.png'
 
 const meaning = [
   { i: EyeOff, t: 'Анонимное обращение', d: 'Вы можете получить помощь без разглашения личных данных' },
@@ -15,7 +14,7 @@ const how = ['Работаем по стандартам медицинской 
 </script>
 
 <template>
-  <PageHero title="Конфиденциальность" tagline="Ваша безопасность и доверие — наш приоритет" :icon="Lock" :img="doctor">
+  <PageHero title="Конфиденциальность" tagline="Ваша безопасность и доверие — наш приоритет" :icon="Lock">
     <p class="accent-line">В «ГАРМОНИЯ_38» мы гарантируем полную конфиденциальность при обращении за медицинской помощью по вопросам алкогольной и наркотической зависимости.</p>
     <p>Контактные данные используются только для связи с вами и обработки обращения.</p>
   </PageHero>

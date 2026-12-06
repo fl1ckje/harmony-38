@@ -3,8 +3,8 @@ import { ShieldCheck, Stethoscope, HeartHandshake } from '@lucide/vue'
 </script>
 
 <template>
-  <ul class="flex flex-wrap gap-x-8 gap-y-3 font-semibold">
-    <li class="flex items-center gap-2"><ShieldCheck class="size-7" />Конфиденциально</li>
-    <li class="flex items-center gap-2"><Stethoscope class="size-7" />Профессионально</li>
+  <ul class="flex flex-wrap gap-3 font-semibold">
+    <li class="tag-red flex items-center gap-2 not-italic"><ShieldCheck class="size-6" />Конфиденциально</li>
+    <li class="tag-red flex items-center gap-2 not-italic"><Stethoscope class="size-6" />Профессионально</li>
   </ul>
 </template>

@@ -1,24 +1,25 @@
 <script setup lang="ts">
 import { ChevronRight } from '@lucide/vue'
-import doctor from '@/assets/doctor_main.png'
-import LogoMark from '@/components/LogoMark.vue'
 import Trust from '@/components/Trust.vue'
 import CtaRow from '@/components/CtaRow.vue'
 import Messengers from '@/components/Messengers.vue'
 import { services, site } from '@/data/site'
 import ServiceLink from '@/components/ServiceLink.vue'
+import logoCross from '@/assets/logo_cross.png'
+import doctor from '@/assets/doctor_main.png'
 </script>
 
 <template>
   <section class="grid items-center gap-6 pt-8 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] lg:pt-12">
     <div class="min-w-0">
-      <LogoMark class="h-16! w-20!" />
-      <h1 class="mt-2 text-[clamp(1.75rem,9.5vw,3.25rem)] leading-none font-extrabold md:text-6xl xl:text-7xl">
-        ГАРМОНИЯ<span class="text-brand">_38</span>
+      <h1
+        class="flex items-center gap-[0.25em] text-[clamp(1.5rem,8vw,3rem)] leading-none font-extrabold whitespace-nowrap xl:text-6xl">
+        <img :src="logoCross" alt="" class="h-[1.15em] w-auto shrink-0" />
+        <span>ГАРМОНИЯ<span class="text-brand">_38</span></span>
       </h1>
       <p class="mt-3 text-lg font-semibold tracking-wider uppercase sm:text-2xl">Наркологическая служба</p>
       <p class="mt-8 max-w-xl text-2xl leading-snug font-extrabold sm:text-4xl">
-        Медицинская помощь при алкогольной и <span class="tag-red not-italic">наркотической</span> зависимости
+        Медицинская помощь при алкогольной и наркотической зависимости
       </p>
       <div class="mt-6">
         <Trust />

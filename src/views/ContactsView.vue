@@ -4,7 +4,6 @@ import { Headset, Clock, MapPin, ClipboardList, Phone, Send, Lock } from '@lucid
 import PageHero from '@/components/PageHero.vue'
 import Messengers from '@/components/Messengers.vue'
 import { site } from '@/data/site'
-import doctor from '@/assets/doctor_main.png'
 
 const name = ref('')
 const phone = ref('')
@@ -17,7 +16,7 @@ function submit() {
 </script>
 
 <template>
-  <PageHero title="Контакты" tagline="Мы на связи, когда нужна помощь" :icon="Headset" :img="doctor">
+  <PageHero title="Контакты" tagline="Мы на связи, когда нужна помощь" :icon="Headset">
     <p>Свяжитесь с нами удобным способом, чтобы получить консультацию, вызвать врача на дом или записаться на лечение.</p>
   </PageHero>
 

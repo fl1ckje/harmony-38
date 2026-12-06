@@ -4,7 +4,6 @@ import PageHero from '@/components/PageHero.vue'
 import CtaRow from '@/components/CtaRow.vue'
 import ServiceLink from '@/components/ServiceLink.vue'
 import { services, situations } from '@/data/site'
-import doctor from '@/assets/doctor_main.png'
 
 const all = [
   ...services.filter((s) => s.id !== 'home-visit'),
@@ -13,8 +12,7 @@ const all = [
 </script>
 
 <template>
-  <PageHero title="Услуги и цены" tagline="Стоимость определяется после консультации" :icon="ClipboardList"
-    :img="doctor">
+  <PageHero title="Услуги и цены" tagline="Стоимость определяется после консультации" :icon="ClipboardList">
     <p>Точная цена зависит от состояния пациента и необходимого объёма помощи. Позвоните или оставьте заявку — врач
       назовёт стоимость до начала лечения.</p>
   </PageHero>
