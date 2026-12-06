@@ -40,8 +40,8 @@ const how = ['Работаем по стандартам медицинской 
   <p class="glass mt-6 flex items-center gap-4 p-5">
     <HeartHandshake class="size-10 shrink-0 text-brand" />
     <span class="leading-loose">
-      <b>Вы можете быть уверены:</b> ваше обращение в «ГАРМОНИЯ_38» останется строго
-      <span class="tag-red font-semibold not-italic">конфиденциальным</span>.
+      <b>Вы можете быть уверены:</b> ваше обращение в «ГАРМОНИЯ_38»
+      <span class="tag-red font-semibold not-italic"> останется строго конфиденциальным.</span>
     </span>
   </p>
   <div class="mt-8 space-y-6">
