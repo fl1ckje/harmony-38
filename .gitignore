@@ -179,4 +179,5 @@ __screenshots__/
 *.timestamp-*-*.mjs
 
 # Repomix
-repomix-output.xml
+repomix-output.*
+repomix.config.*
