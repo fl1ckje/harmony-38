@@ -41,7 +41,7 @@ const how = ['Работаем по стандартам медицинской 
     </ul>
   </section>
 
-  <p class="glass mt-6 flex items-start gap-4 p-5">
+  <p class="glass mt-6 flex items-center gap-4 p-5">
     <HeartHandshake class="size-10 shrink-0 text-brand" />
     <span class="min-w-0 leading-relaxed">
       <b>Вы можете быть уверены:</b> ваше обращение в «ГАРМОНИЯ_38» останется строго
