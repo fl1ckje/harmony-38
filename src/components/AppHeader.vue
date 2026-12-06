@@ -5,7 +5,6 @@ import { Menu, X, MapPin } from '@lucide/vue'
 import LogoMark from './LogoMark.vue'
 import Messengers from './Messengers.vue'
 import { nav, site } from '@/data/site'
-import Pulse from './Pulse.vue'
 
 const open = ref(false)
 const route = useRoute()
@@ -27,8 +26,6 @@ watch(open, (v) => (document.body.style.overflow = v ? 'hidden' : ''))
           <span class="hidden whitespace-nowrap text-[11px] font-medium uppercase tracking-wide text-white/70 sm:block">Наркологическая служба</span>
         </span>
       </RouterLink>
-
-      <Pulse class="hidden h-7! w-28! sm:block xl:hidden 2xl:block" />
 
       <span class="hidden h-10 w-px shrink-0 bg-white/30 xl:block" aria-hidden="true" />
 
