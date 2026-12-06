@@ -47,6 +47,5 @@ const directions = ['Лечение алкогольной зависимост�
     </section>
   </div>
 
-  <p class="glass mt-8 flex items-center gap-3 p-5 font-semibold"><MapPin class="size-7 text-brand" />Работаем для жителей Иркутска и Иркутского района</p>
   <div class="mt-8 space-y-6"><CtaRow primary="Получить консультацию" secondary="Записаться на консультацию" /><Messengers /></div>
 </template>
