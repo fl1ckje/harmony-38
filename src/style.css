@@ -31,7 +31,7 @@
 }
 
 @utility btn {
-  @apply inline-flex items-center justify-center gap-3 rounded-full px-7 py-4 text-base font-bold transition active:scale-[.98] sm:text-lg;
+  @apply inline-flex items-center justify-center gap-2.5 rounded-full px-5 py-4 text-base font-bold transition active:scale-[.98] sm:gap-3 sm:px-7 sm:text-lg;
 }
 
 @utility btn-red {
