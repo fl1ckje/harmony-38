@@ -56,7 +56,7 @@ const directions = ['Лечение алкогольной зависимост�
           <ServiceLink :service="s.id" class="glass flex items-center gap-4 px-5 py-4">
             <component :is="s.icon" class="size-7 shrink-0" />
             <span class="flex-1"><b>{{ s.title }}</b><br /><span class="text-sm text-white/80">{{ s.text
-                }}</span></span>
+            }}</span></span>
             <ChevronRight class="shrink-0 text-brand" />
           </ServiceLink>
         </li>

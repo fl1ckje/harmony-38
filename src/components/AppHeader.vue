@@ -47,7 +47,7 @@ watch(open, (v) => (document.body.style.overflow = v ? 'hidden' : ''))
           <LogoMark />
           <div class="leading-tight">
             <div class="text-xl font-extrabold">ГАРМОНИЯ<span class="text-brand">_38</span></div>
-            <div class="text-sm text-white/80">Наркологическая служба<br />г. Иркутск</div>
+            <div class="text-sm text-white/80">Наркологическая служба<br />г. Иркутск и Иркутский район</div>
           </div>
         </div>
         <button aria-label="Закрыть меню" @click="open = false">

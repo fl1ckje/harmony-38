@@ -15,26 +15,37 @@ const badges = [{ i: Handshake, t: 'Реальные отзывы' }, { i: Users
 
 <template>
   <PageHero title="Отзывы пациентов" tagline="Реальные истории и благодарность за помощь" :icon="Star">
-    <p class="accent-line">Мы ценим доверие каждого, кто обратился в «ГАРМОНИЯ_38». Здесь вы можете ознакомиться с отзывами людей, которым мы помогли справиться с алкогольной и наркотической зависимостью.</p>
+    <p class="accent-line">Мы ценим доверие каждого, кто обратился в «ГАРМОНИЯ_38». Здесь вы можете ознакомиться с
+      отзывами людей, которым мы помогли справиться с алкогольной и наркотической зависимостью.</p>
   </PageHero>
 
   <ul class="glass mt-10 grid grid-cols-2 gap-4 p-5 lg:grid-cols-4">
-    <li v-for="b in badges" :key="b.t" class="flex flex-col items-center gap-2 text-center text-sm font-semibold"><component :is="b.i" class="size-9" />{{ b.t }}</li>
+    <li v-for="b in badges" :key="b.t" class="flex flex-col items-center gap-2 text-center text-sm font-semibold">
+      <component :is="b.i" class="size-9" />{{ b.t }}
+    </li>
   </ul>
 
   <div class="mt-8 space-y-4">
     <article v-for="r in reviews" :key="r.name" class="glass flex gap-5 p-5">
-      <div class="grid size-16 shrink-0 place-items-center rounded-full bg-linear-to-br from-orange-400 to-neon text-2xl font-extrabold" aria-hidden="true">{{ r.name[0] }}</div>
+      <div
+        class="grid size-16 shrink-0 place-items-center rounded-full bg-linear-to-br from-orange-400 to-neon text-2xl font-extrabold"
+        aria-hidden="true">{{ r.name[0] }}</div>
       <div class="flex-1">
-        <div class="flex flex-wrap items-center justify-between gap-2"><h2 class="text-lg font-bold">{{ r.name }}</h2><span class="text-brand" aria-label="5 из 5">★★★★★</span></div>
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-lg font-bold">{{ r.name }}</h2><span class="text-brand" aria-label="5 из 5">★★★★★</span>
+        </div>
         <p class="mt-2 text-white/90">«{{ r.text }}»</p>
       </div>
     </article>
   </div>
 
   <div class="mx-auto mt-8 flex max-w-2xl flex-col gap-4">
-  <RouterLink :to="{ name: 'contacts', hash: '#callback' }" class="btn-ghost w-full"><PenLine class="size-6 shrink-0" />Оставить свой отзыв</RouterLink>
-  <a :href="site.phoneHref" class="btn-red w-full"><Phone class="size-6 shrink-0" />Получить консультацию</a>
-  <Messengers class="mt-2" center />
-</div>
+    <RouterLink :to="{ name: 'contacts', hash: '#callback' }" class="btn-ghost w-full">
+      <PenLine class="size-6 shrink-0" />Оставить свой отзыв
+    </RouterLink>
+    <a :href="site.phoneHref" class="btn-red w-full">
+      <Phone class="size-6 shrink-0" />Получить консультацию
+    </a>
+    <Messengers class="mt-2" center />
+  </div>
 </template>

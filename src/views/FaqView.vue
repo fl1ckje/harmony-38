@@ -15,12 +15,14 @@ const faq = [
 </script>
 
 <template>
-  <PageHero title="Вопросы и ответы" tagline="Ответы на частые вопросы" :icon="CircleHelp" :img="doctor"/>
+  <PageHero title="Вопросы и ответы" tagline="Ответы на частые вопросы" :icon="CircleHelp" :img="doctor" />
   <div class="mt-10 space-y-3">
     <details v-for="f in faq" :key="f.q" class="glass group p-5">
       <summary class="cursor-pointer list-none text-lg font-bold marker:hidden">{{ f.q }}</summary>
       <p class="mt-3 text-white/85">{{ f.a }}</p>
     </details>
   </div>
-  <div class="mt-10"><CtaRow primary="Задать вопрос врачу" secondary="Получить консультацию" /></div>
+  <div class="mt-10">
+    <CtaRow primary="Задать вопрос врачу" secondary="Получить консультацию" />
+  </div>
 </template>

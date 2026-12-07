@@ -9,19 +9,32 @@
 }
 
 @layer base {
-  html { scroll-behavior: smooth; }
+  html {
+    scroll-behavior: smooth;
+  }
+
   body {
     @apply bg-night font-sans text-white antialiased;
     /* background-image: */
-      /* radial-gradient(60rem 30rem at 85% -5%, rgb(45 140 255 / 0.22), transparent 60%), */
-      /* radial-gradient(40rem 25rem at 0% 40%, rgb(229 23 43 / 0.10), transparent 60%); */
+    /* radial-gradient(60rem 30rem at 85% -5%, rgb(45 140 255 / 0.22), transparent 60%), */
+    /* radial-gradient(40rem 25rem at 0% 40%, rgb(229 23 43 / 0.10), transparent 60%); */
     /* background-attachment: fixed; */
     /* background-image: url('./assets/background.png'); */
   }
-  :focus-visible { @apply outline-2 outline-offset-2 outline-neon; }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-neon;
+  }
+
   @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-    * { animation: none !important; transition: none !important; }
+    html {
+      scroll-behavior: auto;
+    }
+
+    * {
+      animation: none !important;
+      transition: none !important;
+    }
   }
 }
 
@@ -31,19 +44,25 @@
 }
 
 @utility btn {
-  @apply inline-flex items-center justify-center gap-2 rounded-full px-4 py-4 text-[clamp(0.8rem,3.8vw,1.125rem)] font-bold whitespace-nowrap transition active:scale-[.98] sm:gap-3 sm:px-7;
+  @apply inline-flex items-center justify-center gap-2 rounded-full px-4 py-4 text-[clamp(0.8rem, 3.8vw, 1.125rem)] font-bold whitespace-nowrap transition active:scale-[.98] sm:gap-3 sm:px-7;
 }
 
 @utility btn-red {
   @apply btn bg-linear-to-b from-[#ff3b4a] to-[#c40f20] text-white;
   box-shadow: 0 0 26px rgb(229 23 43 / 0.55), inset 0 1px 0 rgb(255 255 255 / 0.35);
-  &:hover { filter: brightness(1.1); }
+
+  &:hover {
+    filter: brightness(1.1);
+  }
 }
 
 @utility btn-ghost {
   @apply btn border-2 border-neon/70 bg-panel/50 text-white;
   box-shadow: 0 0 20px rgb(45 140 255 / 0.35);
-  &:hover { @apply bg-neon/20; }
+
+  &:hover {
+    @apply bg-neon/20;
+  }
 }
 
 @utility tag-red {

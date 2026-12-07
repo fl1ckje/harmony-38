@@ -28,8 +28,8 @@ const all = [
       </span>
       <ChevronRight v-if="s.id" class="size-7 shrink-0 text-brand" />
     </ServiceLink>
-    </div>
-    <div class="mt-10">
-      <CtaRow primary="Узнать стоимость" secondary="Получить консультацию" />
-    </div>
+  </div>
+  <div class="mt-10">
+    <CtaRow primary="Узнать стоимость" secondary="Получить консультацию" />
+  </div>
 </template>
