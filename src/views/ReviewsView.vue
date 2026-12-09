@@ -3,6 +3,7 @@ import { Star, Handshake, UsersRound, ShieldCheck, TrendingUp, PenLine, Phone } 
 import PageHero from '@/components/PageHero.vue'
 import Messengers from '@/components/Messengers.vue'
 import { site } from '@/data/site'
+import ReviewForm from '@/components/ReviewForm.vue'
 
 // ВАЖНО: замените на реальные отзывы (с согласия авторов)
 const reviews = [
@@ -39,10 +40,10 @@ const badges = [{ i: Handshake, t: 'Реальные отзывы' }, { i: Users
     </article>
   </div>
 
+  
+
   <div class="mx-auto mt-8 flex max-w-2xl flex-col gap-4">
-    <RouterLink :to="{ name: 'contacts', hash: '#callback' }" class="btn-ghost w-full">
-      <PenLine class="size-6 shrink-0" />Оставить свой отзыв
-    </RouterLink>
+    <ReviewForm />
     <a :href="site.phoneHref" class="btn-red w-full">
       <Phone class="size-6 shrink-0" />Получить консультацию
     </a>
