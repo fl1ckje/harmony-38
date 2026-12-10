@@ -11,22 +11,22 @@
     "type-check": "vue-tsc --build"
   },
   "dependencies": {
-    "@lucide/vue": "^1.80.0",
+    "@lucide/vue": "^1.89.0",
     "@tailwindcss/vite": "^4.3.5",
     "tailwindcss": "^4.3.5",
-    "vue": "^3.5.42",
-    "vue-router": "^5.3.1"
+    "vue": "^3.5.47",
+    "vue-router": "^5.6.1"
   },
   "devDependencies": {
     "@tsconfig/node24": "^24.0.5",
-    "@types/node": "^24.13.4",
-    "@vitejs/plugin-vue": "^6.0.8",
+    "@types/node": "^26.6.12",
+    "@vitejs/plugin-vue": "^6.1.1",
     "@vue/tsconfig": "^0.9.1",
     "npm-run-all2": "^9.0.3",
-    "typescript": "~6.0.0",
+    "typescript": "~6.0.3",
     "vite": "^8.2.2",
     "vite-plugin-vue-devtools": "^8.2.1",
-    "vue-tsc": "^3.3.11"
+    "vue-tsc": "^3.4.1"
   },
   "engines": {
     "node": "^22.18.0 || >=24.12.0"
