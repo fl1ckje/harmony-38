@@ -116,7 +116,7 @@ async function submit() {
       <input v-model="name" required maxlength="100" placeholder="Ваше имя" autocomplete="name"
         class="w-full rounded-xl border border-neon/50 bg-night/70 px-4 py-3.5 outline-none focus:border-neon" />
       <input :value="phone" @input="onPhoneInput" @paste="onPhonePaste" required type="tel" inputmode="tel"
-        autocomplete="tel" :placeholder="PHONE_PLACEHOLDER" pattern="[\d+()\-\s]{10,20}" :class="[
+        autocomplete="tel" :placeholder="PHONE_PLACEHOLDER" :class="[
           'w-full rounded-xl border bg-night/70 px-4 py-3.5 outline-none focus:border-neon',
           phone && !phoneValid ? 'border-brand' : 'border-neon/50',
         ]" />
