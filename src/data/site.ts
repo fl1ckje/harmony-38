@@ -41,3 +41,17 @@ export const situations: { title: string; text: string; icon: Component }[] = [
   { title: 'Купирование абстинентного синдрома', text: 'Облегчение тяжёлого состояния (ломки)', icon: HeartHandshake },
   { title: 'Детоксикация организма', text: 'Очищение, восстановление и поддержка жизненно важных функций', icon: BriefcaseMedical },
 ]
+
+export const legal = {
+  entity: 'ООО «РМА»',
+  entityFull: 'Общество с ограниченной ответственностью «РМА»',
+  ogrn: '1137746775870',
+  inn: '7709935568',
+  license: {
+    number: 'ЛО-77-01-020270',
+    date: '18.08.2020',
+    authority: 'Департамент здравоохранения города Москвы',
+  },
+  legalAddress: '117485, г. Москва, ул. Профсоюзная, д. 100А',
+  officeAddress: 'г. Иркутск, ул. Ядренцева, 90',
+} as const
