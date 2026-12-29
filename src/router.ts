@@ -1,16 +1,11 @@
-<<<<<<< HEAD
 // src/router.ts
 import { createRouter, createWebHistory } from 'vue-router'
-=======
-import type { RouteRecordRaw, RouterScrollBehavior } from 'vue-router'
->>>>>>> c10845ff886f0f914ce9782298ffafbca86e42ab
 
 const page = (
   name: string,
   path: string,
   loader: () => Promise<unknown>,
   title: string,
-<<<<<<< HEAD
   description: string,
 ) => ({
   name,
@@ -102,25 +97,3 @@ router.afterEach((to) => {
     setMeta('property', 'og:locale', 'ru_RU')
   }
 })
-=======
-): RouteRecordRaw => ({
-  name,
-  path,
-  component: loader as never,
-  meta: { title },
-})
-
-export const routes: RouteRecordRaw[] = [
-  page('home', '/', () => import('./views/HomeView.vue'), 'Наркологическая служба в Иркутске'),
-  page('home-visit', '/home-visit', () => import('./views/HomeVisitView.vue'), 'Выезд врача на дом'),
-  page('services', '/services', () => import('./views/ServicesView.vue'), 'Услуги и цены'),
-  page('privacy', '/privacy', () => import('./views/PrivacyView.vue'), 'Конфиденциальность'),
-  page('contacts', '/contacts', () => import('./views/ContactsView.vue'), 'Контакты'),
-  page('reviews', '/reviews', () => import('./views/ReviewsView.vue'), 'Отзывы'),
-  page('about', '/about', () => import('./views/AboutView.vue'), 'О нас'),
-  { path: '/:pathMatch(.*)*', redirect: '/' },
-]
-
-export const scrollBehavior: RouterScrollBehavior = (to) =>
-  to.hash ? { el: to.hash, behavior: 'smooth', top: 90 } : { top: 0 }
->>>>>>> c10845ff886f0f914ce9782298ffafbca86e42ab
