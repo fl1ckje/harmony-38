@@ -71,6 +71,7 @@ export const router = createRouter({
   scrollBehavior: (to) => (to.hash ? { el: to.hash, behavior: 'smooth', top: 90 } : { top: 0 }),
 })
 
+
 // Универсальная функция обновления meta-тегов
 function setMeta(attr: 'name' | 'property', key: string, content: string) {
   let el = document.head.querySelector<HTMLMetaElement>(`meta[${attr}="${key}"]`)

@@ -1,9 +1,6 @@
-import { ViteSSG } from 'vite-ssg'
+import { createApp } from 'vue'
 import App from './App.vue'
-import { routes, scrollBehavior } from './router'
+import { router } from './router'
 import './style.css'
 
-export const createApp = ViteSSG(
-  App,
-  { routes, scrollBehavior },
-)
+createApp(App).use(router).mount('#app')
