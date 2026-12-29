@@ -24,7 +24,7 @@ const all = [
       <span class="block min-w-0 flex-1">
         <span class="block text-xl font-bold">{{ s.title }}</span>
         <span class="mt-1 block text-white/80">{{ s.text }}</span>
-        <span class="mt-3 block font-semibold text-neon">Цена: уточняйте у врача</span>
+        <span class="mt-3 block font-semibold text-neon">Цена: от 5000 ₽</span>
       </span>
       <ChevronRight v-if="s.id" class="size-7 shrink-0 text-brand" />
     </ServiceLink>
