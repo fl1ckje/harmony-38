@@ -3,13 +3,9 @@ import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
 import tailwindcss from '@tailwindcss/vite'
 
-// https://vite.dev/config/
 export default defineConfig({
   base: '/',
-  plugins: [
-    vue(),
-    tailwindcss(),
-  ],
+  plugins: [vue(), tailwindcss()],
   resolve: {
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url)),
@@ -18,4 +14,8 @@ export default defineConfig({
   build: {
     assetsInlineLimit: 0,
   },
-})
+  ssgOptions: {
+    dirStyle: 'flat',
+    formatting: 'minify',
+  },
+} as any)

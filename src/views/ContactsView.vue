@@ -3,7 +3,7 @@ import { computed, nextTick, ref } from 'vue'
 import { Headset, Clock, MapPin, ClipboardList, Phone, Send, Lock } from '@lucide/vue'
 import PageHero from '@/components/PageHero.vue'
 import Messengers from '@/components/Messengers.vue'
-import { site } from '@/data/site'
+import { site, legal } from '@/data/site'
 import { sendToWorker } from '@/lib/sendToWorker'
 
 const PHONE_PLACEHOLDER = '+7 (999) 123-45-67'
@@ -103,6 +103,9 @@ async function submit() {
           <MapPin class="size-9 shrink-0" /><span><b>Зона обслуживания</b><br />г. Иркутск и Иркутский район</span>
         </li>
         <li class="glass flex items-center gap-4 p-5">
+          <MapPin class="size-9 shrink-0" /><span><b>Адрес офиса</b><br />{{ legal.officeAddress }}</span>
+        </li>
+        <li class="glass flex items-center gap-4 p-5">
           <ClipboardList class="size-9 shrink-0" /><span><b>Форма обращения</b><br />Выезд на дом, консультация,
             лечение</span>
         </li>
@@ -145,4 +148,21 @@ async function submit() {
       </p>
     </form>
   </div>
+  <section id="requisites" class="glass mt-10 p-6">
+    <h2 class="text-2xl font-extrabold">Реквизиты</h2>
+    <dl class="mt-4 grid gap-x-6 gap-y-3 text-sm sm:grid-cols-[max-content_1fr]">
+      <dt class="font-semibold text-white/80">Юридическое лицо</dt>
+      <dd>{{ legal.entityFull }}</dd>
+      <dt class="font-semibold text-white/80">ОГРН</dt>
+      <dd>{{ legal.ogrn }}</dd>
+      <dt class="font-semibold text-white/80">ИНН</dt>
+      <dd>{{ legal.inn }}</dd>
+      <dt class="font-semibold text-white/80">Юридический адрес</dt>
+      <dd>{{ legal.legalAddress }}</dd>
+      <dt class="font-semibold text-white/80">Адрес офиса в Иркутске</dt>
+      <dd>{{ legal.officeAddress }}</dd>
+      <dt class="font-semibold text-white/80">Медицинская лицензия</dt>
+      <dd>№ {{ legal.license.number }} от {{ legal.license.date }}, выдана {{ legal.license.authority }}</dd>
+    </dl>
+  </section>
 </template>

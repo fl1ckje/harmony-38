@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /?/
+
+Clean-param: utm_source&utm_medium&utm_campaign&utm_term&utm_content&yclid&ysclid
+
+Sitemap: https://garmonia38.ru/sitemap.xml
